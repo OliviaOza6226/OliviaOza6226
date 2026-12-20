@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey folks, I'm OliviaOza6226 💻
 
-<!--
-**OliviaOza6226/OliviaOza6226** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I break things, then fix them. Product engineer.
 
-Here are some ideas to get you started:
+**Things I build with:** Python, Zig, SQL, Ruby, Kotlin, Python & Django
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- ⚡ Loves puzzles
+- 🌱 Learning Turkish and Hebrew
+- 💬 Ask me about performance
+
+### Fun fact
+
+- ⚡ I learned Git before I learned HTML.
+
+### Spoken languages
+
+- Speaks Malay
+
+### These days
+
+- 🧪 Exploring side projects
+- 🔨 Building a game prototype
+
+_Feel free to reach out if something here resonates._
